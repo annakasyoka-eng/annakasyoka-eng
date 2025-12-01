@@ -1,16 +1,42 @@
-## Hi there 👋
+# 👋 Hey there, I'm **Anna**
 
-<!--
-**annakasyoka-eng/annakasyoka-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌱 **Currently learning:** Python, programming basics, and slowly exploring AI and data-driven concepts.
 
-Here are some ideas to get you started:
+💡 I'm curious about **how things work**, and I love building beginner-friendly projects that help me grow as a developer. I'm exploring different paths — from Python to frontend work — and I'm excited to see where my tech journey leads.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔧 **My Tech Stack**
+
+### **Languages & Tools**
+
+* 🐍 **Python** (Beginner — learning syntax, logic, and libraries)
+* 🌐 **HTML & CSS** (building small projects like weather apps)
+* ⚡ Git & GitHub (version control, pushing changes, creating repositories)
+
+---
+
+## ✨ **What I'm Working On**
+
+* Building a **Forecast Hub** weather app
+* Learning how to work with **APIs**
+* Improving my **design sense** and clean layout skills
+* Practicing consistent Git commits (even for small changes!)
+
+---
+
+## 🎯 **My Goals**
+
+* Strengthen my Python skills
+* Understand Python libraries (Pandas, NumPy, Matplotlib)
+* Build simple AI or data science projects as I learn
+* Become confident with Git, GitHub, and project structuring
+
+---
+
+## 🤝 **Let's Connect**
+
+Feel free to check out my repositories or reach out!
+
+📌 *More updates coming as I grow.* 🌱✨
+
