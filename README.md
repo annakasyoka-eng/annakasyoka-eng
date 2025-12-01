@@ -10,10 +10,10 @@
 
 ### **Languages & Tools**
 
-* 🐍 **Python** (Beginner — learning syntax, logic, and libraries)
-* 🌐 **HTML & CSS** (building small projects like weather apps)
-* ⚡ Git & GitHub (version control, pushing changes, creating repositories)
-
+* 🐍 **Python** (learning syntax, logic, and libraries)
+* 🌐 **HTML & CSS** 
+* ⚡ Git & GitHub 
+*  JavaScript
 ---
 
 ## ✨ **What I'm Working On**
@@ -21,7 +21,6 @@
 * Building a **Forecast Hub** weather app
 * Learning how to work with **APIs**
 * Improving my **design sense** and clean layout skills
-* Practicing consistent Git commits (even for small changes!)
 
 ---
 
@@ -30,7 +29,6 @@
 * Strengthen my Python skills
 * Understand Python libraries (Pandas, NumPy, Matplotlib)
 * Build simple AI or data science projects as I learn
-* Become confident with Git, GitHub, and project structuring
 
 ---
 
